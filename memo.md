@@ -2,7 +2,7 @@
 
 **Prepared by:** Arunthathi U V  
 **Data Scope:** 391,149 cleaned customer-attributed transactions (`£8,568,758` revenue | `18,401` orders | `4,334` customers)  
-**Dashboard:** [Tableau Public Link] (https://public.tableau.com/app/profile/arunthathi.u.v/viz/RetailSalesandCustomerRetentionDashboard/Dashboard1?publish=yes) | **SQL Pipeline:** [Project 1 GitHub Repo] (https://github.com/Arunthathi-UV/retail-data-cleaning-sql)
+**Dashboard:** https://public.tableau.com/app/profile/arunthathi.u.v/viz/RetailSalesandCustomerRetentionDashboard/Dashboard1?publish=yes | **SQL Pipeline:** https://github.com/Arunthathi-UV/retail-data-cleaning-sql
 
 ---
 
