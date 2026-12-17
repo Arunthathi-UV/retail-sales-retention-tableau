@@ -2,7 +2,7 @@
 
 An interactive executive dashboard built in **Tableau Public** using the SQL-cleaned UK online retail dataset (`391,149` transactions from Dec 2010 to Dec 2011) produced in [**Project 1: Retail Data Cleaning & SQL Analysis**](https://github.com/Arunthathi-UV/retail-data-cleaning-sql).
 
-* **Live Interactive Dashboard:** [View on Tableau Public](PASTE_YOUR_TABLEAU_PUBLIC_LINK_HERE)
+* **Live Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/arunthathi.u.v/viz/RetailSalesandCustomerRetentionDashboard/Dashboard1?publish=yes)
 * **One-Page Executive Memo:** [`memo.md`](memo.md)
 
 ![Retail Sales and Customer Retention Dashboard](images/dashboard.png)
