@@ -5,7 +5,7 @@ An interactive executive dashboard built in **Tableau Public** using the SQL-cle
 * **Live Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/arunthathi.u.v/viz/RetailSalesandCustomerRetentionDashboard/Dashboard1?publish=yes)
 * **One-Page Executive Memo:** [`memo.md`](memo.md)
 
-![Retail Sales and Customer Retention Dashboard](images/dashboard.png)
+![Retail Sales and Customer Retention Dashboard]([images/dashboard.png](https://github.com/Arunthathi-UV/retail-sales-retention-tableau/blob/main/dashboard.png))
 
 ---
 
